@@ -1,0 +1,9 @@
+- Azure Custom Handler
+    - https://github.com/mildronize/azure-functions-with-bun-hono?tab=readme-ov-file
+    - Note: Functions is not a standard reverse proxy. Some features such as response streaming, HTTP/2, and WebSockets are not available
+- Nammatham should run outside Azure Functions Runtime.
+- Support any Web Framework, e.g. Hono, Express.
+- Auto create `host.json` , https://github.com/mildronize/azure-functions-with-bun-hono/blob/main/host.json
+- Use `func start` will read settings from `host.json`
+- Support auto generate `function.json` like nammatham v1
+- Support Dev Mode auto reload server https://github.com/mildronize/azure-functions-with-bun-hono/blob/main/host.json
