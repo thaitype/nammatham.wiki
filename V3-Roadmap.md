@@ -13,6 +13,8 @@
 - [X] Move deployable files into `.nmt` for generated `function.json`, `host.json`, built the bundle files
 - [X] Can bundle with bundler and support monorepo (**#110)**
     - In v2, depends on [Azure functions Official Framework](https://github.com/Azure/azure-functions-nodejs-library) that cannot make bundle, using custom handler will solve the problem
+- [X] `nammatham` command supports to any custom handler using JavaScript/TypeScript both Bun and Node.js runtime.
+    - [ ] However, `nammatham` also publish as the package framework for creating Azure Functions App easily.
 
 ## Documentation
 - [ ] Add doc site: https://nammatham.thaitype.dev/
