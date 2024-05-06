@@ -1,4 +1,5 @@
-## Features
+## Design Goal
+- [X] Support both Bun and Node.js, Bun is first-class citizen  
 - [X] Support Azure Custom Handler
     - https://github.com/mildronize/azure-functions-with-bun-hono?tab=readme-ov-file
     - Note: Functions is not a standard reverse proxy. Some features such as response streaming, HTTP/2, and WebSockets are not available
