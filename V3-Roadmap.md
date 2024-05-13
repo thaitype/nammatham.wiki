@@ -21,7 +21,20 @@ https://github.com/thaitype/nammatham/issues/129
     - [ ] However, `nammatham` also publish as the package framework for creating Azure Functions App easily.
 
 ## Progress
+- [X] Use Azure Custom Handler
+- [X] Support Node.js and Bun.js on [Hono](https://hono.dev/) Framework.
+    - [X] E2E Test for Node.js with Github Actions
+      - [X] Build on Linux and deploy to Azure
+      - [X] Build on Windows and deploy to Azure
+      - [X] Build on Mac only
+    - [X] E2E Test for Bun with Github Actions
+        - [X] Build on Linux and deploy to Azure
+        - [X] Build on Windows and deploy to Azure
+        - [X] Build on Mac only
+- [X] Support bundle and monorepo code
 
+Github Actions E2E Results
+- https://github.com/thaitype/nammatham/actions/runs/9042196321
 
 ## Documentation
 - [ ] Add doc site: https://nammatham.thaitype.dev/
