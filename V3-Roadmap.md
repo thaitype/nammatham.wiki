@@ -1,3 +1,7 @@
+## Proposal
+
+https://github.com/thaitype/nammatham/issues/129
+
 ## Design Goal
 - [X] Support both Bun and Node.js, Bun is first-class citizen  
 - [X] Support Azure Custom Handler
@@ -15,6 +19,9 @@
     - In v2, depends on [Azure functions Official Framework](https://github.com/Azure/azure-functions-nodejs-library) that cannot make bundle, using custom handler will solve the problem
 - [X] `nammatham` command supports to any custom handler using JavaScript/TypeScript both Bun and Node.js runtime.
     - [ ] However, `nammatham` also publish as the package framework for creating Azure Functions App easily.
+
+## Progress
+
 
 ## Documentation
 - [ ] Add doc site: https://nammatham.thaitype.dev/
