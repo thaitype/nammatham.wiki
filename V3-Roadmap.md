@@ -39,3 +39,6 @@ Github Actions E2E Results
 ## Documentation
 - [ ] Add doc site: https://nammatham.thaitype.dev/
 
+## Candidate Features
+- Support Node.js Runtime (from Official Azure Functions) when it can bundle and use with monorepo
+- Run outside `func start` process, without changing the code, may using flag `deployment=standalone`
